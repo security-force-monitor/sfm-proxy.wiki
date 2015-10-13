@@ -9,6 +9,6 @@ These are notes from when a Drupal backend was being considered.
 * [Relation](https://www.drupal.org/project/relation): [Related modules](https://www.drupal.org/node/2202751)
 * [Entity reference](https://www.drupal.org/project/entityreference)
 * [References](https://www.drupal.org/project/references)
-* [Field group)(https://www.drupal.org/project/field_group)
-* [Field collection)(https://www.drupal.org/project/field_collection)
+* [Field group](https://www.drupal.org/project/field_group)
+* [Field collection](https://www.drupal.org/project/field_collection)
 * [Features](https://www.drupal.org/project/features)
